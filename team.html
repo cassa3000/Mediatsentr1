@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Команда — Медиацентр АПТ</title>
+<meta name="description" content="Команда и наставники медиацентра Асбестовского политехникума.">
+<meta name="keywords" content="команда, наставники, медиацентр, АПТ, Асбест">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="img/favicon.png" type="image/png">
+</head>
+<body>
+
+<header>
+  <div class="container header-inner">
+    <a href="index.html" class="logo" aria-label="На главную">
+      <img src="img/logo.png" alt="Логотип Медиацентра Асбестовского политехникума">
+      <span class="logo-text">Медиацентр Асбестовского политехникума</span>
+    </a>
+    <button class="burger" aria-label="Меню">☰</button>
+    <nav><ul>
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="about.html">О нас</a></li>
+      <li><a href="directions.html">Направления</a></li>
+      <li><a href="news.html">Новости</a></li>
+      <li><a href="articles.html">Статьи</a></li>
+      <li><a href="team.html" class="active">Команда</a></li>
+      <li><a href="gallery.html">Галерея</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contacts.html">Контакты</a></li>
+      <li><a href="sitemap.html">Карта сайта</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<div class="meta-bar">
+  <div class="container meta-inner">
+    <span>🕒 <span class="js-clock"></span></span>
+    <span>👥 Посетителей: <b class="js-visitors">—</b></span>
+  </div>
+</div>
+
+<div class="hero hero-inner">
+  <div class="container">
+    <h1>Наша <em>команда</em></h1>
+    <p>Люди, которые делают медиацентра ярче.</p>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+     
+    <div class="team-grid">
+      
+      <!-- Руководитель -->
+      <article class="team-item">
+        <div class="team-photo">
+          <img src="img/team-ignatova.jpg" alt="Игнатова Милена Денисовна">
+        </div>
+        <div class="team-info">
+          <div class="team-header" onclick="toggleTeam(this)">
+            <div>
+              <h3 class="team-name">Игнатова Милена Денисовна</h3>
+              <span class="team-role">👩‍🏫 Руководитель</span>
+            </div>
+            <span class="team-toggle">+</span>
+          </div>
+          <div class="team-content">
+            <p class="team-fact">💡 Вдохновляет команду и ведёт к победам</p>
+            <p>Педагог дополнительного образования, наставник медиацентра. Руководит проектами, помогает студентам развиваться и представлять колледж на конкурсах.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Москвичева Виолетта -->
+      <article class="team-item">
+        <div class="team-photo">
+          <img src="img/team-moskvicheva.jpg" alt="Москвичева Виолетта">
+        </div>
+        <div class="team-info">
+          <div class="team-header" onclick="toggleTeam(this)">
+            <div>
+              <h3 class="team-name">Москвичева Виолетта</h3>
+              <span class="team-group">ИС-24</span>
+              <span class="team-role">📸 Фотограф</span>
+            </div>
+            <span class="team-toggle">+</span>
+          </div>
+          <div class="team-content">
+            <p class="team-fact">💡 Ловит самые эмоциональные кадры</p>
+            <p>Специализируется на репортажной съёмке мероприятий. Её фотографии передают атмосферу и эмоции момента.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Миннибаева Эвелина -->
+      <article class="team-item">
+        <div class="team-photo">
+          <img src="img/team-kelaskina.jpg" alt="Келаскина Елизавета">
+        </div>
+        <div class="team-info">
+          <div class="team-header" onclick="toggleTeam(this)">
+            <div>
+              <h3 class="team-name">Келаскина Елизавета</h3>
+              <span class="team-group">ЧС-26</span>
+              <span class="team-role">📸 Фотограф</span>
+            </div>
+            <span class="team-toggle">+</span>
+          </div>
+          <div class="team-content">
+            <p class="team-fact">💡 Мастер портретной съёмки</p>
+            <p>Создаёт выразительные портреты преподавателей и студентов. Работает со светом и композицией.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Васильев Артем -->
+      <article class="team-item">
+        <div class="team-photo">
+          <img src="img/team-vasilev.jpg" alt="Васильев Артем">
+        </div>
+        <div class="team-info">
+          <div class="team-header" onclick="toggleTeam(this)">
+            <div>
+              <h3 class="team-name">Васильев Артем</h3>
+              <span class="team-group">СП-25-1</span>
+              <span class="team-role">🎬 Видеограф</span>
+            </div>
+            <span class="team-toggle">+</span>
+          </div>
+          <div class="team-content">
+            <p class="team-fact">💡 Монтирует ролики за одну ночь</p>
+            <p>Отвечает за съёмку и монтаж видеороликов. Создаёт динамичные репортажи о жизни колледжа.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Патрушев Михаил -->
+      <article class="team-item">
+        <div class="team-photo">
+          <img src="img/team-patrushev.jpg" alt="Патрушев Михаил">
+        </div>
+        <div class="team-info">
+          <div class="team-header" onclick="toggleTeam(this)">
+            <div>
+              <h3 class="team-name">Патрушев Михаил</h3>
+              <span class="team-group">ЭРО-24</span>
+              <span class="team-role">🎬 Видеограф</span>
+            </div>
+            <span class="team-toggle">+</span>
+          </div>
+          <div class="team-content">
+            <p class="team-fact">💡 Снимает репортажи в любую погоду</p>
+            <p>Работает на городских и колледжных мероприятиях. Снимает как на улице, так и в помещении.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Тропина Анастасия -->
+      <article class="team-item">
+        <div class="team-photo">
+          <img src="img/team-tropina.jpg" alt="Тропина Анастасия">
+        </div>
+        <div class="team-info">
+          <div class="team-header" onclick="toggleTeam(this)">
+            <div>
+              <h3 class="team-name">Тропина Анастасия</h3>
+              <span class="team-group">ОПИ-24</span>
+              <span class="team-role">✍️ Корреспондент</span>
+            </div>
+            <span class="team-toggle">+</span>
+          </div>
+          <div class="team-content">
+            <p class="team-fact">💡 Берёт интервью, от которых мурашки</p>
+            <p>Пишет статьи и берёт интервью у преподавателей и студентов. Находит интересные истории.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Павлова Александра -->
+      <article class="team-item">
+        <div class="team-photo">
+          <img src="img/team-pavlova.jpg" alt="Павлова Александра">
+        </div>
+        <div class="team-info">
+          <div class="team-header" onclick="toggleTeam(this)">
+            <div>
+              <h3 class="team-name">Павлова Александра</h3>
+              <span class="team-group">ЧС-24</span>
+              <span class="team-role">🎵 Клипмейкер</span>
+            </div>
+            <span class="team-toggle">+</span>
+          </div>
+          <div class="team-content">
+            <p class="team-fact">💡 Создаёт клипы, которые хочется пересматривать</p>
+            <p>Монтирует музыкальные клипы и творческие видео. Работает с эффектами и переходами.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Хабибулина Яна -->
+      <article class="team-item">
+        <div class="team-photo">
+          <img src="img/team-khabibulina.jpg" alt="Хабибулина Яна">
+        </div>
+        <div class="team-info">
+          <div class="team-header" onclick="toggleTeam(this)">
+            <div>
+              <h3 class="team-name">Хабибулина Яна</h3>
+              <span class="team-group">ОПИ-25</span>
+              <span class="team-role">🎵 Клипмейкер</span>
+            </div>
+            <span class="team-toggle">+</span>
+          </div>
+          <div class="team-content">
+            <p class="team-fact">💡 Добавляет магию в каждый монтаж</p>
+            <p>Создаёт креативные видео с необычными эффектами. Любит экспериментировать со стилями.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Распутина Ксения -->
+      <article class="team-item">
+        <div class="team-photo">
+          <img src="img/team-rasputina.jpg" alt="Распутина Ксения">
+        </div>
+        <div class="team-info">
+          <div class="team-header" onclick="toggleTeam(this)">
+            <div>
+              <h3 class="team-name">Распутина Ксения</h3>
+              <span class="team-group">ОПИ-25</span>
+              <span class="team-role">🎵 Клипмейкер</span>
+            </div>
+            <span class="team-toggle">+</span>
+          </div>
+          <div class="team-content">
+            <p class="team-fact">💡 Придумывает креативные переходы</p>
+            <p>Отвечает за монтаж и визуальные эффекты. Создаёт плавные и интересные переходы между кадрами.</p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div><h4>Медиацентр АПТ</h4><p>Студенческое медиа Асбестовского политехникума.</p></div>
+      <div><h4>Контакты</h4><p>Руководитель: <strong>Игнатова Милена</strong><br>Педагог дополнительного образования</p></div>
+      <div><h4>Адрес</h4><p>г. Асбест, ул. Ладыженского, 7<br>Пн–Пт: с 8:00</p></div>
+      <div><h4>Ссылки</h4><p>
+        <a href="https://vk.ru/media_apt" target="_blank" rel="noopener">Группа ВКонтакте</a><br>
+        <a href="https://vk.ru/asbest_college" target="_blank" rel="noopener">Асбестовский политехникум</a><br>
+        <a href="sitemap.html">Карта сайта</a>
+      </p></div>
+    </div>
+    <div class="footer-bottom">© 2026 Медиацентр Асбестовского политехникума</div>
+  </div>
+</footer>
+
+<script src="script/script.js"></script>
+</body>
+</html>
